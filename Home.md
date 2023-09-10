@@ -6,7 +6,7 @@
 Profa. Ana Cláudia Rossi 
 
 Membros:
-* Julian de Campos Teixeira - 32210779
+-> Julian de Campos Teixeira - 32210779:
 
 -> Luis Gustavo Aguirre Castanho - 32216653:
 * Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
