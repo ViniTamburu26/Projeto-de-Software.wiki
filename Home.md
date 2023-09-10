@@ -17,6 +17,30 @@ O software de serviço de apoio a moradores em situação de vulnerabilidade é 
 2. Assistente social;
 3. Instituição.
 
+1. O indivíduo em situação de vulnerabilidade consegue:
 
+* Registrar suas informações pessoais; 
+* Acessar chat de suporte;
+* Consultar instituição disponível na região;
+* Localizar instalações sanitárias;
+* Verificar disponibilidade em ponto de distribuição de alimento;
+* Localizar fontes de água potável;
+* Reservar lugar em abrigo;
+* Solicitar assistência médica.
+
+2. Assistente social:
+
+* Registrar individuo em situação de vulnerabilidade;
+* Acessar chat de suporte;
+* Localizar individuo em vulnerabilidade;
+* Gerar relatório do individuo.
+
+3. Instituição:
+
+* Ofertar serviços disponíveis;
+* Agendar eventos/atividades;
+* Registrar-se como instituição afiliada.
+
+![Caso de Uso drawio](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/11fde76f-f5d4-42b5-9a7e-45c269b80a7f)
 
 
