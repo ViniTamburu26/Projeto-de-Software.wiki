@@ -10,7 +10,7 @@ Membros:
 
 -> Luis Gustavo Aguirre Castanho - 32216653:
 * Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
-* Procurando estágio
+* Procurando estágio;
 * Interesse em Desenvolvimento de Software (Java, C, Python).
 
 -> Vinicius Moreira Tamburu - 32227515:
