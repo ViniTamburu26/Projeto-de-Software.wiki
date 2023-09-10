@@ -8,9 +8,9 @@ Profa. Ana Cláudia Rossi
 Membros:
 
 -> Julian de Campos Teixeira - 32210779:
-* Estudante de Ciência da computação na Universidade Presbiteriana Mackenzie;
+* Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
 * Buscando a primeira oportunidade de estágio;
-* Interesse em cyberseguran, desenvolvimento em java, C e python;
+* Interesse em Cibersegurança e Desenvolvimento em Java, C e Python.
 
 -> Luis Gustavo Aguirre Castanho - 32216653:
 * Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
