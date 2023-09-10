@@ -8,7 +8,12 @@ Profa. Ana Cláudia Rossi
 Membros:
 * Julian de Campos Teixeira - 32210779
 * Luis Gustavo Aguirre Castanho - 32216653
-* Vinicius Moreira Tamburu - 32227515
+
+* Vinicius Moreira Tamburu - 32227515:
+- Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
+- Estagiário de TI na Czarnikow
+- Tenho interesse em I.A, DevOps, Cibersegurança e Desenvolvimento de Software.
+
 
 
 ***
