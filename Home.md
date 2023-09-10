@@ -21,9 +21,9 @@ O software de serviço de apoio a moradores em situação de vulnerabilidade é 
 
 3 atores atuam no modelo desse software:
 
-1 - Indivíduo em situação de vulnerabilidade;
-2 - Assistente social;
-3 - Instituição.
+1. Indivíduo em situação de vulnerabilidade;
+2. Assistente social;
+3. Instituição.
 
 ***
 
