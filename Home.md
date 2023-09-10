@@ -25,6 +25,8 @@ O software de serviço de apoio a moradores em situação de vulnerabilidade é 
 2 - Assistente social;
 3 - Instituição.
 
+***
+
 1. O indivíduo em situação de vulnerabilidade consegue:
 
 * Registrar suas informações pessoais; 
