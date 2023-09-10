@@ -7,7 +7,11 @@ Profa. Ana Cláudia Rossi
 
 Membros:
 * Julian de Campos Teixeira - 32210779
-* Luis Gustavo Aguirre Castanho - 32216653
+
+-> Luis Gustavo Aguirre Castanho - 32216653:
+* Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
+* Procurando estágio
+* Interesse em Desenvolvimento de Software (Java, C, Python).
 
 -> Vinicius Moreira Tamburu - 32227515:
 * Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
