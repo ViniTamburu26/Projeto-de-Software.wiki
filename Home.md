@@ -38,14 +38,14 @@ O software de serviço de apoio a moradores em situação de vulnerabilidade é 
 * Reservar lugar em abrigo;
 * Solicitar assistência médica.
 
-2. Assistente social:
+2. O assistente social consegue:
 
 * Registrar individuo em situação de vulnerabilidade;
 * Acessar chat de suporte;
 * Localizar individuo em vulnerabilidade;
 * Gerar relatório do individuo.
 
-3. Instituição:
+3. A instituição consegue:
 
 * Ofertar serviços disponíveis;
 * Agendar eventos/atividades;
