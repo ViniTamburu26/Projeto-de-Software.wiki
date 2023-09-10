@@ -41,6 +41,7 @@ O software de serviço de apoio a moradores em situação de vulnerabilidade é 
 * Agendar eventos/atividades;
 * Registrar-se como instituição afiliada.
 
+
 ![Caso de Uso drawio](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/11fde76f-f5d4-42b5-9a7e-45c269b80a7f)
 
 
