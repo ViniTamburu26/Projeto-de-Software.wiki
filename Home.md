@@ -6,6 +6,7 @@
 Profa. Ana Cláudia Rossi 
 
 Membros:
+
 -> Julian de Campos Teixeira - 32210779:
 
 -> Luis Gustavo Aguirre Castanho - 32216653:
