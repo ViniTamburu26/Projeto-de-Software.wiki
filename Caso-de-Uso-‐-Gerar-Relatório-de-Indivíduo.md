@@ -1,4 +1,5 @@
 *Luis Gustavo Aguirre Castanho - 32216653
+
 ***Especificação de Caso de Uso - Gerar Relatório de Individuo**
 
 Este caso de uso permite ao Assistente Social gerar relatórios e atualizar informações de indivíduos em situação de vulnerabilidade.
