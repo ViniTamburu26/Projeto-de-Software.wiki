@@ -3,7 +3,6 @@
 
 **Especificação de Caso de Uso - Ofertar Serviços Disponíveis**
 
-
 -Este caso de uso permite à instituição ofertar serviços disponíveis em determinadas localidades.
 
 
