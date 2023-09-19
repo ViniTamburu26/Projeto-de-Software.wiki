@@ -1,6 +1,6 @@
 *Vinicius Moreira Tamburu - 32227515
 
-**Especificação de Caso de Uso - Consultar Instituição na região**
+**Especificação de Caso de Uso - Consultar Instituição na Região**
 
 * Este caso de uso permite ao Indivíduo consultar uma ou mais Instituições na região para obter suporte. 
 
