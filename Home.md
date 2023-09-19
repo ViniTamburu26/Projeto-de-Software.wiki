@@ -26,7 +26,8 @@ Membros:
 
 ***
 
-**EmpathyLink - Software de serviço de apoio à moradores em situação de vulnerabilidade:**
+**                              EmpathyLink 
+Software de serviço de apoio à moradores em situação de vulnerabilidade:**
 
 ***
 
