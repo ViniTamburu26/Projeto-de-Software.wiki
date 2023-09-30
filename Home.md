@@ -23,10 +23,8 @@ Membros:
 
 
 ***
+![Modern_Creative_Technology_Logo-removebg-preview](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/c2c94a12-c3c4-49ed-baaa-fe126d47d81c)
 
-<p align="center">
-  <img width="460" height="300" src="https://imgur.com/a/OuP24x1">
-</p>
 ***
 
 **Software de serviço de apoio à moradores em situação de vulnerabilidade:**
