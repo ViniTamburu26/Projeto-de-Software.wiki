@@ -74,7 +74,7 @@ O EmpathyLink é uma ferramenta crucial para organizações e agências que trab
 * Registrar-se como instituição afiliada.
 
 
-
+# Diagramas Caso de Uso
 ***
 Versão 1.0
 ![Caso de Uso drawio](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/5569d43d-2d8e-446f-859b-7b670d6f113d)
@@ -83,4 +83,6 @@ Versão 1.0
 ***
 Versão 2.0
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/237f3f7e-dadf-4c63-a348-8a2fd92729aa)
+
+***
 
