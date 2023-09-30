@@ -78,7 +78,8 @@ O EmpathyLink é uma ferramenta crucial para organizações e agências que trab
 # Diagramas Caso de Uso
 ***
 Versão 1.0
-![Caso de Uso drawio](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/5569d43d-2d8e-446f-859b-7b670d6f113d)
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/faf04ca7-aa59-4510-a50a-7ccc3e1bfd84)
+
 
 
 ***
