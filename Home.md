@@ -50,25 +50,28 @@ O software de serviço de apoio a moradores em situação de vulnerabilidade é 
 1. O indivíduo em situação de vulnerabilidade consegue:
 
 * Registrar suas informações pessoais; 
-* Acessar chat de suporte;
-* Consultar instituição disponível na região;
-* Localizar instalações sanitárias;
+* Acessar suporte em tempo real;
+* Consultar instituições na região;
+* Solicitar assistência;
 * Verificar disponibilidade em ponto de distribuição de alimento;
 * Localizar fontes de água potável;
 * Reservar lugar em abrigo;
-* Solicitar assistência médica.
+* Localizar instalações sanitárias.
 
 2. O assistente social consegue:
 
 * Registrar individuo em situação de vulnerabilidade;
-* Acessar chat de suporte;
-* Localizar individuo em vulnerabilidade;
+* Acessar suporte em tempo real;
+* Atender solicitação de assistência;
 * Gerar relatório do individuo.
 
 3. A instituição consegue:
 
-* Ofertar serviços disponíveis;
-* Agendar eventos/atividades;
+* Atender solicitação de assistência;
+* Cadastrar ponto de apoio;
+* Cadastrar serviços oferecidos;
+* Gerar relatório de impacto;
+* Agendar eventos/ações beneficentes;
 * Registrar-se como instituição afiliada.
 
 
