@@ -25,7 +25,7 @@ Membros:
 ***
 
 <p align="center">
-  <img width="600" height="400" src="![Modern_Creative_Technology_Logo-removebg-preview](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/8cd2665c-6899-4897-8241-fa746207d5ea)">
+  <src="![Modern_Creative_Technology_Logo-removebg-preview](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/8cd2665c-6899-4897-8241-fa746207d5ea)">
 </p>
 
 ***
