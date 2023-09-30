@@ -26,7 +26,7 @@ Membros:
 ![Modern_Creative_Technology_Logo-removebg-preview](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/c2c94a12-c3c4-49ed-baaa-fe126d47d81c)
 ***
 
-## Descrição do Projeto
+# Descrição do Projeto
 **Software de serviço de apoio à moradores em situação de vulnerabilidade:**
 
 O EmpathyLink é uma ferramenta crucial para organizações e agências que trabalham com pessoas que enfrentam dificuldades socioeconômicas. Esse software desempenha um papel fundamental na gestão e entrega de serviços de apoio a indivíduos e famílias em situações de vulnerabilidade, como desabrigados, refugiados, desempregados, vítimas de desastres naturais, entre outros.
@@ -75,7 +75,7 @@ O EmpathyLink é uma ferramenta crucial para organizações e agências que trab
 * Registrar-se como instituição afiliada.
 
 
-# Diagramas Caso de Uso
+## Diagramas Caso de Uso
 ***
 Versão 1.0
 ![Caso de Uso drawio](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/5569d43d-2d8e-446f-859b-7b670d6f113d)
