@@ -24,7 +24,8 @@ Membros:
 
 ***
 
-**EmpathyLink**
+![Modern Creative Technology Logo](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/fb840ba4-95d0-444d-9837-1169096904ae)
+
 
 ***
 **Software de serviço de apoio à moradores em situação de vulnerabilidade:**
