@@ -1,3 +1,13 @@
+# Diagrama de Classes
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/ce57431a-1675-4a73-8f51-31bc220a80bd)
+
+
+
+
+
+
+
+
 ## Dicionário
 
 ***
@@ -102,6 +112,7 @@
 * _Responsavel_ --> Instituição responsável pela organização do evento
 
 ***
+
 
 
 
