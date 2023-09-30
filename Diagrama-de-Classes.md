@@ -87,7 +87,7 @@
 
 ***
 
-**RelatorioDeIndividuo** 
+**Relatorio De Individuo** 
 
 -->Classe para representar um relatório de um individuo específico, que pode ser gerado por um assistente social
 * _Id_Relatorio_
