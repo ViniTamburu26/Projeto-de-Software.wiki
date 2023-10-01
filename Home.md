@@ -70,7 +70,6 @@ O EmpathyLink é uma ferramenta crucial para organizações e agências que trab
 * Atender solicitação de assistência;
 * Cadastrar ponto de apoio;
 * Cadastrar serviços oferecidos;
-* Gerar relatório de impacto;
 * Agendar eventos/ações beneficentes;
 * Registrar-se como instituição afiliada.
 
