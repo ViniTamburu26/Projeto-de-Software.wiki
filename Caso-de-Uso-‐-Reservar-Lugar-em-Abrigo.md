@@ -1,6 +1,6 @@
 *Vinicius Moreira Tamburu - 32227515
 
-**Especificação de Caso de Uso - Reservar lugar em abrigo**
+**Especificação de Caso de Uso - Reservar Lugar em Abrigo**
 
 * Este caso de uso permite ao Indivíduo reservar um lugar em um abrigo disponível. 
 
