@@ -87,3 +87,6 @@ Versão 2.0
 
 ***
 
+Versão 3.0
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/cd7576cb-4f31-4b12-ae4a-cca4549ee000)
+
