@@ -52,7 +52,7 @@ O EmpathyLink é uma ferramenta crucial para organizações e agências que trab
 * Registrar suas informações pessoais; 
 * Acessar suporte em tempo real;
 * Consultar instituições na região;
-* Solicitar assistência;
+* Solicitar assistência médica;
 * Verificar disponibilidade em ponto de distribuição de alimento;
 * Localizar fontes de água potável;
 * Reservar lugar em abrigo;
@@ -60,19 +60,20 @@ O EmpathyLink é uma ferramenta crucial para organizações e agências que trab
 
 2. O assistente social consegue:
 
-* Registrar individuo em situação de vulnerabilidade;
-* Acessar suporte em tempo real;
-* Atender solicitação de assistência;
-* Gerar relatório do individuo.
+* Afiliar-se a uma instituição;
+* Atualizar prontuário do indivíduo;
+* Atender solicitação de assistência médica.
 
 3. A instituição consegue:
 
-* Atender solicitação de assistência;
 * Cadastrar ponto de apoio;
 * Cadastrar serviços oferecidos;
 * Agendar eventos/ações beneficentes;
-* Registrar-se como instituição afiliada.
-
+* Registrar-se como instituição afiliada;
+* Atualizar situação de vagas em abrigo;
+* Atualizar disponibilidade de alimento;
+* Atualizar disponibilidade de água;
+* Atualizar disponibilidade em instalação sanitária;
 
 # Diagramas Caso de Uso
 ***
@@ -88,5 +89,6 @@ Versão 2.0
 ***
 
 Versão 3.0
-![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/cd7576cb-4f31-4b12-ae4a-cca4549ee000)
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/2a40be29-82c7-4d3d-9563-a10005d5f614)
+
 
