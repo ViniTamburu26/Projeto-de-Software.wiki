@@ -49,12 +49,12 @@ O EmpathyLink é uma ferramenta crucial para organizações e agências que trab
 
 1. O indivíduo em situação de vulnerabilidade consegue:
 
-* Registrar suas informações pessoais; 
+* Registrar dados pessoais; 
 * Acessar suporte em tempo real;
 * Consultar instituições na região;
 * Solicitar assistência médica;
-* Verificar disponibilidade em ponto de distribuição de alimento;
-* Localizar fontes de água potável;
+* Verificar disponibilidade de alimento em ponto de apoio;
+* Localizar ponto de distribuição de água potável;
 * Reservar lugar em abrigo;
 * Localizar instalações sanitárias.
 
