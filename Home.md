@@ -53,7 +53,7 @@ O EmpathyLink é uma ferramenta crucial para organizações e agências que trab
 * Acessar suporte em tempo real;
 * Consultar instituições na região;
 * Solicitar assistência médica;
-* Verificar disponibilidade de alimento em ponto de apoio;
+* Reservar refeição em ponto de distribuição de alimento;
 * Localizar ponto de distribuição de água potável;
 * Reservar lugar em abrigo;
 * Localizar instalações sanitárias.
@@ -89,6 +89,6 @@ Versão 2.0
 ***
 
 Versão 3.0
-![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/2a40be29-82c7-4d3d-9563-a10005d5f614)
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/2ec3ddc1-3f67-47b7-931e-0928a519f3d5)
 
 
