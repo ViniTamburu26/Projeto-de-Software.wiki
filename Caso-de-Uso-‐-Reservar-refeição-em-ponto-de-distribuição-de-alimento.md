@@ -1,0 +1,8 @@
+*Luis Gustavo Aguirre Castanho - 32216653
+
+**Especificação de Caso de Uso - Reservar refeição em ponto de distribuição de alimento**
+
+- Este caso de uso permite ao indivíduo em situação de vulnerabilidade verificar a disponibilidade de alimento em um ponto de distribuição de sua escolha e caso deseje, reservar uma refeição.
+- Os pontos de distribuição não funcionam exclusivamente mediante reserva, portanto, o indivíduo em situação de vulnerabilidade pode verificar a disponibilidade em um ponto de distribuição, não fazer a reserva e solicitar uma refeição diretamente no ponto. A reserva tem como intuito garantir ao indivíduo que durante seu trajeto ao ponto de distribuição, as refeições não se esgotem.
+
+[Link para acessar o template de caso de uso](https://docs.google.com/document/d/1b248Tr6L8eBiaww0EJJ08_2Cb-gTltA2L7IOXkjLwCY/edit?usp=sharing)
