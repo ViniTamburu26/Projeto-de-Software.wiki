@@ -3,9 +3,9 @@
 
 ***
 
-**Individuo** 
+**Individuo em Situação de Vulnerabilidade** 
 
--->Classe para representar um individuo em situação de vulnerabilidade
+-->Classe para representar um individuo em situação de vulnerabilidade.
 * _Id_Individuo_
 * _Nome_
 * _Idade_
@@ -14,20 +14,18 @@
 * _SituaçãoDeVulnerabilidade_ ->  Uma descrição da situação de vulnerabilidade do indivíduo
 
 ***
-
 **Assistente Social** 
 
---> Classe para representar o assistente social
+--> Classe para representar o assistente social.
 * _Id_Assistente_
 * _Nome_
 * _Telefone_
 * _Email_ 
 
 ***
-
 **Instituição** 
 
---> Classe para representar uma instituição
+--> Classe para representar uma instituição.
 * _Id_Instituicao_
 * _Nome_
 * _Endereco_
@@ -36,14 +34,13 @@
 * _TipoDeInstituicao_ -> O tipo de instituição (ONG, governo, instituição de caridade, etc.)
 
 ***
+**Solicitação Atendimento Médico**
 
-**Solicitação**
-
- --> Classe para representar uma solicitação feita por um individuo, que pode ser atendida por um assistente social
+ --> Classe para representar uma solicitação de atendimento médico feita por um individuo, que pode ser atendida por um assistente social.
 * _Id_solicitacao_
 * _Id_solicitante_
 * _Id_assistente_
-* _DataDeCriacao_
+* _DataDeSolicitacao_
 * _DataDeAtendimento_
 * _Descricao_ -> Uma descrição detalhada da solicitação, incluindo quaisquer informações relevantes.
 * _TipoDeAssistencia_ -> O tipo específico de assistência solicitada (alimentação, abrigo, assistência médica, etc.).
@@ -51,23 +48,9 @@
 * _Estado_ -> O estado atual da solicitação (pendente, em andamento, concluída, etc.).
 
 ***
-
-**Serviço**
-
- -->Classe para representar um serviço ofertado por uma instituição afiliada
-
-* _IdServico_
-* _Nome_
-* _Descricao_ -> Uma descrição detalhada do serviço, incluindo o que ele oferece e como é prestado.
-* _Categoria_ -> Categorias ou tipos de serviços às quais o serviço pertence (alimentação, abrigo, assistência médica, auxilio psicológico, etc.).
-* _Custo_
-* _Responsavel_ -> Instituição que oferta o serviço
-
-***
-
 **Ponto de Apoio** 
 
--->Classe para representar um ponto de apoio gerenciado por uma instituição afiliada
+-->Classe para representar um ponto de apoio gerenciado por uma instituição afiliada.
 * _Id_
 * _Endereco_
 * _InfoDeContato_ 
@@ -77,23 +60,65 @@
 
 
 ***
+**Abrigo** 
 
-**Relatorio De Individuo** 
+--> Subclasse de Ponto de Apoio, representa um abrigo, onde o usuário pode reservar sua estadia por uma noite.
+* _Capacidade_
+* _VagasDisponiveis_
 
--->Classe para representar um relatório de um individuo específico, que pode ser gerado por um assistente social
-* _Id_Relatorio_
-* _DataGeracao_
-* _Individuo_ --> Objeto da classe indivíduo que contém as informações relevantes do indivíduo
-* _AssistenteResponsavel_ --> O nome ou identificação do assistente social que criou o relatório.
-* _HistoricoDeAssistencia_ --> Um histórico das assistências anteriores fornecidas ao indivíduo.
-* _NecessidadesERequisitos_ --> As necessidades específicas do indivíduo e os requisitos para assistência futura.
-* _Obs_ --> Qualquer informação adicional relevante ou observações feitas pelo assistente social.
+***
+**Ponto de Distribuição de Alimento**
+
+--> Subclasse de Ponto de Apoio, representa um ponto de distribuição de alimentos, onde o usuário pode retirar uma refeição (reservada ou não).
+* _Cardapio_
+* _RefeicoesDisponiveis_
+
+
+***
+**Ponto de Distribuição de água potável**
+
+--> Subclasse de Ponto de Apoio, representa um ponto de distribuição de alimentos, onde o usuário pode beber água potável. Essa classe não utiliza necessita de reservas.
+* _DisponibilidadeDeAgua_  
+
+***
+**Instalação Sanitária**
+
+--> Subclasse de Ponto de Apoio, representa uma instalação sanitária, onde o usuário pode realizar atividades relacionadas a higiene pessoal (banheiros, banhos, escovação de dentes, etc.).
+* _RecursosDisponiveis_
+* _NumDeSanitarios_
+* _NumDeChuveiros
+* _KitsDeHigieneDisponiveis_
+
+***
+**Serviço**
+
+ -->Classe para representar um serviço ofertado por uma instituição afiliada.
+* _IdServico_
+* _Nome_
+* _Descricao_ -> Uma descrição detalhada do serviço, incluindo o que ele oferece e como é prestado.
+* _Regulamento_ -> Qualquer regulamento interno ou regras que aqueles que desejam usufruir do serviço devem seguir.
+* _Responsavel_ -> Instituição que oferta o serviço
 
 ***
 
+**Estadia**
+
+--> Subclasse de Serviço. Representa a estadia que um indivíduo pode reservar em um abrigo.
+
+***
+**Refeição**
+
+--> Subclasse de Serviço. Representa a refeição que um indivíduo pode reservar em ponto de distribuição de alimento.
+
+***
+
+**Kit de higiene**
+
+--> Subclasse de Serviço. Representa os kits de higiene que um indivíduo pode reservar em uma instalação sanitária.
+***
 **Evento**
 
---> Classe para representar um evento beneficente organizado por uma instituição
+--> Classe para representar um evento beneficente organizado por uma instituição.
 * _Id_Evento_
 * _Nome_
 * _Data_
@@ -103,9 +128,21 @@
 * _Responsavel_ --> Instituição responsável pela organização do evento
 
 ***
+**Reserva**
+
+--> Classe para representar as reservas que podem ser feitas no sistema (kits de higiene, refeição e estadia).
+* _Data_
+* _Horario_
+
+
+***
 
 # Diagrama de Classes
+Versão 1.0
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/ce57431a-1675-4a73-8f51-31bc220a80bd)
+
+Versão 2.0
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/da6efa83-6f60-45c6-ac2d-425ec8f9c55e)
 
 
 
