@@ -62,7 +62,7 @@
 ***
 **Abrigo** 
 
---> Subclasse de Ponto de Apoio, representa um abrigo, onde o usuário pode reservar sua estadia.
+--> Subclasse de Ponto de Apoio, representa um abrigo que deve estar filiado à uma instituição, onde o usuário pode reservar sua estadia.
 * _Capacidade_
 * _VagasDisponiveis_
 
