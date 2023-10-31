@@ -11,4 +11,4 @@
 
 
 
-<img width="500" alt="Captura de tela 2023-10-31 112800" src="https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/d6535424-75b7-4a87-9b37-abbfd54413ec">
+<img width="700" alt="Captura de tela 2023-10-31 112800" src="https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/d6535424-75b7-4a87-9b37-abbfd54413ec">
