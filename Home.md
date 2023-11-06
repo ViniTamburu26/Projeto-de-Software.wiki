@@ -9,19 +9,21 @@ Membros:
 * Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
 * Buscando a primeira oportunidade de estágio;
 * Interesse em Cibersegurança e Desenvolvimento em Java, C e Python.
-![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)
+
+
 
 -> Luis Gustavo Aguirre Castanho - 32216653:
 * Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
 * Procurando estágio;
 * Interesse em Desenvolvimento de Software (Java, C, Python).
-![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)
+
+
 
 -> Vinicius Moreira Tamburu - 32227515:
 * Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
 * Estagiário de TI na Czarnikow;
 * Tenho interesse em I.A, DevOps, Cibersegurança e Desenvolvimento de Software.
-![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)
+
 
 
 ***
