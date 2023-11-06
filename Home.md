@@ -9,21 +9,19 @@ Membros:
 * Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
 * Buscando a primeira oportunidade de estágio;
 * Interesse em Cibersegurança e Desenvolvimento em Java, C e Python.
-![image]({https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white}) www.linkedin.com/in/julian-teixeira-85502222b/
+![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)
 
 -> Luis Gustavo Aguirre Castanho - 32216653:
 * Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
 * Procurando estágio;
 * Interesse em Desenvolvimento de Software (Java, C, Python).
-![image]({https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white}) www.linkedin.com/in/luis-gustavo-aguirre-castanho-0638b1210/
+![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)
 
 -> Vinicius Moreira Tamburu - 32227515:
 * Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
 * Estagiário de TI na Czarnikow;
 * Tenho interesse em I.A, DevOps, Cibersegurança e Desenvolvimento de Software.
-![image]({https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white}) www.linkedin.com/in/vinicius-tamburu-2b98a514a
-
-
+![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)
 
 
 ***
