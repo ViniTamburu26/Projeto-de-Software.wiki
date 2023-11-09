@@ -1,7 +1,7 @@
 *Julian de Campos Teixeira - 32210779
 
 
-**Especificação de Caso de Uso - Atualizar situação de vagas em abrigo**
+**Especificação de Caso de Uso - Solicitar assistência médica**
 
 - Este caso de uso permite à Instituição atualizar informações sobre a situação das vagas em abrigos.
 
