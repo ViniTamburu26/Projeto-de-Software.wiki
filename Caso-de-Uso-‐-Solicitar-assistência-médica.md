@@ -3,7 +3,7 @@
 
 **Especificação de Caso de Uso - Solicitar assistência médica**
 
-- Este caso de uso permite à Instituição atualizar informações sobre a situação das vagas em abrigos.
+- Este caso de uso permite que o indivíduo em situação de vulnerabilidade solicite assistência médica que deve ser atendida por um assistente social. 
 
 
 # Link para acessar o template de caso de uso
