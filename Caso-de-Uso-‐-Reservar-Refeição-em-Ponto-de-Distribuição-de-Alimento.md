@@ -18,4 +18,5 @@ Versão 2.0
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/389b91ac-49d8-413b-9e9e-31833b4f1d72)
 
 # **Diagrama de Sequência do Caso de uso detalhado:**
-![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/dd11316e-f911-4f0c-a4be-e2257cb9e85a)
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/1acbb0dc-2526-4b26-bced-395f23426e4b)
+
