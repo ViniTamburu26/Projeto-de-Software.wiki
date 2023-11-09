@@ -9,11 +9,11 @@
 [clique aqui](https://docs.google.com/document/d/1b248Tr6L8eBiaww0EJJ08_2Cb-gTltA2L7IOXkjLwCY/edit?usp=sharing)
 
 # **Diagrama de Sequência Inicial do Caso de uso:**
-Versão 1.0
+**Versão 1.0:**
 
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/6430ecb4-0b31-46da-b731-229fdbb47714)
 
-Versão 2.0
+**Versão 2.0:**
 
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/389b91ac-49d8-413b-9e9e-31833b4f1d72)
 
