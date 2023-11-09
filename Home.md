@@ -10,7 +10,7 @@ Membros:
 * Buscando a primeira oportunidade de estágio;
 * Interesse em Cibersegurança e Desenvolvimento em Java, C e Python.
 
-<img src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" data-canonical-src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" width="20" height="20" />  https://www.linkedin.com/in/julian-teixeira-85502222b/
+<img src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" data-canonical-src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" width="15" height="15" />  https://www.linkedin.com/in/julian-teixeira-85502222b/
 
 
 -> Luis Gustavo Aguirre Castanho - 32216653:
@@ -18,7 +18,7 @@ Membros:
 * Procurando estágio;
 * Interesse em Desenvolvimento de Software (Java, C, Python).
 
-<img src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" data-canonical-src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" width="20" height="20" />  https://www.linkedin.com/in/luis-gustavo-aguirre-castanho-0638b1210/
+<img src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" data-canonical-src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" width="15" height="15" />  https://www.linkedin.com/in/luis-gustavo-aguirre-castanho-0638b1210/
 
 
 -> Vinicius Moreira Tamburu - 32227515:
@@ -26,7 +26,7 @@ Membros:
 * Estagiário de TI na Czarnikow;
 * Tenho interesse em I.A, DevOps, Cibersegurança e Desenvolvimento de Software.
 
-<img src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" data-canonical-src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" width="20" height="20" />  https://www.linkedin.com/in/vinicius-tamburu-2b98a514a/
+<img src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" data-canonical-src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" width="15" height="15" />  https://www.linkedin.com/in/vinicius-tamburu-2b98a514a/
 
 
 ***
