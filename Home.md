@@ -9,7 +9,7 @@ Membros:
 * Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie;
 * Buscando a primeira oportunidade de estágio;
 * Interesse em Cibersegurança e Desenvolvimento em Java, C e Python.
-<img src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" data-canonical-src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" width="10" height="10" />
+<img src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" data-canonical-src="https://user-images.githubusercontent.com/99184393/188185026-93637cf8-67e9-439a-b33a-6feba7b8bd21.png" width="20" height="20" /> https://www.linkedin.com/in/julian-teixeira-85502222b/
 
 
 -> Luis Gustavo Aguirre Castanho - 32216653:
