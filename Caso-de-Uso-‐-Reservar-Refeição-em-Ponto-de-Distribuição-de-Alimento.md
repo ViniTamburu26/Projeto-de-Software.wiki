@@ -19,5 +19,6 @@ Versão 2.0
 
 # **Diagrama de Sequência do Caso de uso detalhado:**
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/c47eb803-9b13-48ff-bfcf-c049480d8ee6)
+obs** --> Abrir em outra guia para melhor visualização
 
 
