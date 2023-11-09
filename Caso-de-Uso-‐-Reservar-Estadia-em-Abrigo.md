@@ -3,7 +3,7 @@
 **Especificação de Caso de Uso - Reservar Estadia em Abrigo**
 
 * Este caso de uso permite ao Indivíduo reservar estadia em um abrigo disponível filiado à uma Instituição.
-# Link para acessar o documento do caso de uso
+# Link para acessar o documento do Caso de Uso:
 [clique aqui](https://docs.google.com/document/d/10RPMQP4nj95hhkJgqRX-E4sFwpD7C7YE/edit?usp=sharing&ouid=113998989925157147649&rtpof=true&sd=true) 
 
 # **Diagrama de Sequência Inicial do Caso de Uso:**
