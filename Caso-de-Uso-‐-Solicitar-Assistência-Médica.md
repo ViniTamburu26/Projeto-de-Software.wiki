@@ -11,7 +11,7 @@
 
 # **Diagrama de Sequência Inicial do Caso de Uso**
 
-**Versão 2.0:**
+**Versão 1.0:**
 
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144359181/9b82ef04-721c-4490-99f3-5d128f7df9b6)
 
