@@ -16,7 +16,7 @@
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144359181/9b82ef04-721c-4490-99f3-5d128f7df9b6)
 
 
-# **Diagrama de Sequência detalhado do Caso de Uso**
+# **Diagrama de Sequência Detalhado do Caso de Uso**
 
 **Versão 1.0:**
 
