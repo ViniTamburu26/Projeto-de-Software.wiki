@@ -96,6 +96,7 @@ Membros:
 ***
 
 **Versão 3.0:**
-![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/2ec3ddc1-3f67-47b7-931e-0928a519f3d5)
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/5eb46303-7617-4cd7-b658-fba039d2c0c5)
+
 
 
