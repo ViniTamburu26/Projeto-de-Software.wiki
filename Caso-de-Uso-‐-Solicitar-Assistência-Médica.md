@@ -21,4 +21,4 @@
 **Versão 1.0:**
 
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144359181/966fa97e-ed61-41da-9ac8-626142598906)
-
+obs** --> Abrir imagem em outra guia para melhor visualização
