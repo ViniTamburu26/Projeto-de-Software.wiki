@@ -6,10 +6,10 @@
 - Este caso de uso permite que o indivíduo em situação de vulnerabilidade solicite assistência médica que deve ser atendida por um assistente social. 
 
 
-# Link para acessar o template de Caso de Uso:
+# Link para acessar o template de Caso de Uso
 [clique aqui](https://docs.google.com/document/d/1wHxYWxSnxwNfU58kmu4sWF7eQ-CwYA0p/edit?usp=sharing&ouid=106850981474664338698&rtpof=true&sd=true)
 
-# **Diagrama de Sequência Inicial do Caso de Uso:**
+# **Diagrama de Sequência Inicial do Caso de Uso**
 
 **Versão 2.0:**
 
