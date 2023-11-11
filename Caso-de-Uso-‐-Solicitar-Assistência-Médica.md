@@ -28,7 +28,7 @@
 obs** --> Abrir imagem em outra guia para melhor visualização
 
 
-# **Diagrama de Classe Inicial do Caso de Uso**
+# **Diagrama de Classe de Projeto Inicial do Caso de Uso**
 
 **Versão 1.0:**
 
