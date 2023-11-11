@@ -9,7 +9,7 @@
 # **Diagrama de Sequência Inicial do Caso de Uso**
 **Versão 1.0:**
 
-<img width="600" alt="Captura de tela 2023-10-31 112800" src="https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/d6535424-75b7-4a87-9b37-abbfd54413ec">
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/d6535424-75b7-4a87-9b37-abbfd54413ec)
 
 **Versão 2.0:**
 
