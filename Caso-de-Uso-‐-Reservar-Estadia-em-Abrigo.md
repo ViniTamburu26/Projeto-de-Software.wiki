@@ -12,3 +12,5 @@
 <img width="600" alt="Captura de tela 2023-10-31 112800" src="https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/d6535424-75b7-4a87-9b37-abbfd54413ec">
 
 # **Diagrama de Sequência Detalhado do Caso de Uso**
+**Versão 1.0:**
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/26bdb8ee-6887-4fb5-b4d9-70c67c4af7ce)
