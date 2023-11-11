@@ -18,7 +18,10 @@
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/389b91ac-49d8-413b-9e9e-31833b4f1d72)
 
 # **Diagrama de Sequência Detalhado do Caso de Uso**
-![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/c47eb803-9b13-48ff-bfcf-c049480d8ee6)
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/0bd95b7d-f481-4bf0-a848-175d4afc2ccb)
+
 obs** --> Abrir imagem em outra guia para melhor visualização
 
+# **Diagrama de Classe de Projeto do Caso de Uso**
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/fae06974-6f6b-4ced-b185-14c5e91a9b53)
 
