@@ -23,5 +23,5 @@ obs** --> Abrir imagem em outra guia para melhor visualização
 # **Diagrama de Classes de Projeto do Caso de Uso**
 **Versão 1.0:**
 
-![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/4b270f3b-44e3-43f0-b30c-78ca2877ad4d)
+![image](<img width="606" alt="image" src="https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/462c7bc9-f8d6-4549-bb3a-8d55623f2850">)
 
