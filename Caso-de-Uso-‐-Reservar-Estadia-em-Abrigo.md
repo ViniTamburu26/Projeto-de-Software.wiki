@@ -17,6 +17,7 @@
 
 # **Diagrama de Sequência Detalhado do Caso de Uso**
 **Versão 1.0:**
+
 <img width="606" alt="image" src="https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/48373d8a-6726-455d-b767-1bd952d7498d">
 
 obs** --> Abrir imagem em outra guia para melhor visualização
