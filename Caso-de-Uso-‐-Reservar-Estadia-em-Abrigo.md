@@ -19,13 +19,13 @@
 **Versão 1.0:**
 
 
-<img width="606" alt="image" src="https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/48373d8a-6726-455d-b767-1bd952d7498d">
+<img width="900" alt="image" src="https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/48373d8a-6726-455d-b767-1bd952d7498d">
 
 obs** --> Abrir imagem em outra guia para melhor visualização
 
 # **Diagrama de Classes de Projeto do Caso de Uso**
 **Versão 1.0:**
 
-<img width="299" alt="image" src="https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/fe1bf95a-6523-42c0-8148-3c3c0c6473c0">
+<img width="606" alt="image" src="https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/fe1bf95a-6523-42c0-8148-3c3c0c6473c0">
 
 
