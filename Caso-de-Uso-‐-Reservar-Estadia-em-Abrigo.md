@@ -13,7 +13,8 @@
 
 **Versão 2.0:**
 
-![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/9242b3a0-cb66-41c0-8aa3-810d3cdef692)
+<img width="361" alt="image" src="https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/6a49535f-2f96-496c-9080-6188abc1a62f">
+
 
 # **Diagrama de Sequência Detalhado do Caso de Uso**
 **Versão 1.0:**
