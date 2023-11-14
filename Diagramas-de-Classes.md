@@ -146,5 +146,5 @@
 
 ***
 
-# Diagrama de Classe de Projeto
+# Diagrama de Classes de Projeto
 
