@@ -147,4 +147,5 @@
 ***
 
 # Diagrama de Classes de Projeto
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/a43bc20c-ae15-498e-9071-47e642d6c514)
 
