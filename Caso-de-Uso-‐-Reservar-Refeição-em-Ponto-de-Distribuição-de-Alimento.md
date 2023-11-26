@@ -22,7 +22,8 @@
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/0bd95b7d-f481-4bf0-a848-175d4afc2ccb)
 
 **Versão 2.0:**
-![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/272f227c-6603-446c-800b-30bf82a3dc73)
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144508430/ee475c0a-ac4c-485c-a8eb-a1080fe75348)
+
 
 obs** --> Abrir imagem em outra guia para melhor visualização
 
