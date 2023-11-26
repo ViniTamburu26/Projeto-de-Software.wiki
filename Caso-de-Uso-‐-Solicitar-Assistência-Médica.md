@@ -27,6 +27,11 @@
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144359181/5e4c6e9f-b222-4b98-a37b-0f429e22c38e)
 obs** --> Abrir imagem em outra guia para melhor visualização
 
+**Versão 2.0:**
+
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144359181/81b9889f-3c03-4518-a400-d4fb53cdeb17)
+obs** --> Abrir imagem em outra guia para melhor visualização
+
 
 # **Diagrama de Classe de Projeto Inicial do Caso de Uso**
 
