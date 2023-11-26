@@ -39,3 +39,7 @@ obs** --> Abrir imagem em outra guia para melhor visualização
 
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144359181/d58997e6-50e7-4584-af8d-886adb4e1689)
 
+**Versão 2.0:**
+
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144359181/a2e2eb61-b561-42d1-96e3-01f68a652ba5)
+
