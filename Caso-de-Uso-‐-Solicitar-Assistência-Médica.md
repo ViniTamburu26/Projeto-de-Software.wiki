@@ -41,5 +41,5 @@ obs** --> Abrir imagem em outra guia para melhor visualização
 
 **Versão 2.0:**
 
-![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144359181/a2e2eb61-b561-42d1-96e3-01f68a652ba5)
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/144359181/49c94651-b0ee-4426-a7d8-a73d28395489)
 
