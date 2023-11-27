@@ -28,7 +28,6 @@ obs** --> Abrir imagem em outra guia para melhor visualização
 
 
 ![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/2f9c06c1-8626-4ed0-821e-ac7be90fc59f)
-
 obs** --> Abrir imagem em outra guia para melhor visualização
 
 # **Diagrama de Classes de Projeto do Caso de Uso**
