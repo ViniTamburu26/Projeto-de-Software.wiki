@@ -24,7 +24,8 @@
 **Versão 2.0:**
 
 
-<img width ="900" alt="image"src="https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/8bad01b7-6149-48d9-92eb-06576ed3e392">
+![image](https://github.com/ViniTamburu26/Projeto-de-Software/assets/128432808/2f9c06c1-8626-4ed0-821e-ac7be90fc59f)
+
 
 obs** --> Abrir imagem em outra guia para melhor visualização
 
