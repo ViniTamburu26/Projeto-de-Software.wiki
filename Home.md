@@ -62,7 +62,7 @@ Membros:
 * Solicitar assistência médica;
 * Reservar refeição em ponto de distribuição de alimento;
 * Localizar ponto de distribuição de água potável;
-* Reservar lugar em abrigo;
+* Reservar estadia em abrigo;
 * Localizar instalações sanitárias.
 
 2. O assistente social consegue:
